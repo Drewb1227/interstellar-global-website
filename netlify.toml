@@ -1,0 +1,3 @@
+# Optional Netlify config (not required for a single static HTML)
+[build]
+  publish = "."
